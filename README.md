@@ -2,6 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPLv3-green?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.1-orange?style=flat-square)
 
 > CLI tool for WordPress security assessment. Detects exposed sensitive routes and user enumeration via REST API (with summary and full output modes).
 
@@ -82,6 +83,16 @@ huntWP -u https://target.com --json results.json --output results.txt
 Compact table sorted by risk level. Clean for screenshots.
 
 ![default mode](https://raw.githubusercontent.com/xHuntr3ss/xHuntr3ss-assets/refs/heads/main/huntWP/huntWP-default-mode2.png)
+
+---
+
+## Changelog
+
+### v2.1
+- Extracted `parse_args()` as standalone function for cleaner separation of concerns
+- Added `build_session_kwargs()` to centralize HTTP session parameters (headers, cookies, proxy, SSL, timeout)
+- Added `KeyboardInterrupt` handler — clean exit on Ctrl+C instead of traceback
+- Fixed `export_json()` to output compact format instead of pretty-print
 
 ---
 

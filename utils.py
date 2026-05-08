@@ -15,7 +15,7 @@ def print_banner() -> None:
     print(":                                      ▄▄ ▄▄ ▄▄ ▄▄ ▄▄  ▄▄ ▄▄▄▄▄▄ ██     ██ █████▄                                      :")
     print(":                                    ▚▘██▄██ ██ ██ ███▄██   ██   ██ ▄█▄ ██ ██▄▄█▀                                      :")
     print(":                                    ▞▖██ ██ ▀███▀ ██ ▀██   ██    ▀██▀██▀  ██                                          :")
-    print(":                created by @xHuntr3ss                                                       version:2.0               :")
+    print(":                created by @xHuntr3ss                                                       version:2.1               :")
     print("························································································································")
     print(COLORS["reset"])
 
@@ -225,7 +225,7 @@ def export_json(
     }
 
     with open(filepath, "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2)
+        json.dump(output, f)
 
 
 def export_txt(
